@@ -4,7 +4,7 @@ import java.sql.ResultSet;
 
 class StudentDAO {
 
-    public void insertStudent(Student s) {
+    public void insertStudent(Studentt s) {
 
         try {
 
